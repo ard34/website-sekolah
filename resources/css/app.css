@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .site-container {
+        @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+    }
+
+    .section-muted {
+        @apply bg-slate-50;
+    }
+
+    .section-title {
+        @apply text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl;
+    }
+
+    .section-subtitle {
+        @apply mt-2 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base;
+    }
+
+    .content-card {
+        @apply rounded-lg border border-slate-200 bg-white shadow-sm;
+    }
+
+    .content-card-body {
+        @apply p-5 sm:p-6;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-md bg-slate-950 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50;
+    }
+
+    .date-badge {
+        @apply inline-flex rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600;
+    }
+
+    .empty-state {
+        @apply rounded-lg border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500;
+    }
+
+    .admin-card {
+        @apply rounded-lg border border-slate-200 bg-white shadow-sm;
+    }
+
+    .admin-table {
+        @apply min-w-full divide-y divide-slate-200;
+    }
+
+    .admin-table th {
+        @apply bg-slate-50 px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500;
+    }
+
+    .admin-table td {
+        @apply px-4 py-4 align-middle text-sm text-slate-700;
+    }
+}
